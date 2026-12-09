@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account — CVV Bank</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="brand">🏦 CVV BanK </div>
+        <a href="dashboard.html" class="nav-link">← Back to Dashboard</a>
+    </header>
+
+    <main class="container">
+        <div class="card form-card">
+            <h2>Create New Account</h2>
+            <p class="sub">Enter details to generate your 11-digit account number.</p>
+
+            <div id="alertBox" class="alert-box hidden"></div>
+
+            <form onsubmit="createAccount(event)">
+                <label for="createName">Account Holder Name</label>
+                <input type="text" id="createName" placeholder="Enter Full Name" required>
+
+				<label for="createPin">Enter 6-Digit PIN</label>
+				<input type="password" id="createPin" maxlength="6" pattern="\d{6}" title="Please enter a 6-digit PIN" placeholder="Enter 6-digit PIN" required>
+
+                <label for="createBalance">Initial Deposit (₹)</label>
+                <input type="number" id="createBalance" min="0" step="0.01" value="0" required>
+
+                <button type="submit" class="btn primary">Create Account</button>
+            </form>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

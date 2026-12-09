@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Accounts — C.VV Bank</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="brand">🏦 C.VV Bank</div>
+        <a href="dashboard.html" class="nav-link">← Back to Dashboard</a>
+    </header>
+
+    <main class="container">
+        <div class="card table-card">
+            <div class="table-header">
+                <div>
+                    <h2>All Bank Accounts</h2>
+                    <p class="sub">Live records from MySQL database.</p>
+                </div>
+                <button onclick="loadAllAccounts()" class="btn outline">↻ Refresh</button>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>11-Digit Account Number</th>
+                            <th>Account Holder Name</th>
+                            <th>Balance (₹)</th>
+                        </tr>
+                    </thead>
+                    <tbody id="accountsTableBody">
+                        <tr><td colspan="4" class="empty-row">Loading accounts...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
